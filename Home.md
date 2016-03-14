@@ -6,3 +6,4 @@ Summary
 
 - [Project Planning](ProjectPlanning)
 - [HTML Documentation](HTMLDocs)
+- [GIT Version Control](GitVersionControl)
