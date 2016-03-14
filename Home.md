@@ -2,7 +2,8 @@ Welcome to the fabcademy-light wiki!
 
 This is a short fabacademy light course I'm trying to experiment. 
 
-Summary
+### Summary
+
 
 - [Project Planning](ProjectPlanning)
 - [HTML Documentation](HTMLDocs)
